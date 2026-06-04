@@ -1,0 +1,73 @@
+.event-card {
+  width: 260px;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 10px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.event-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* .event-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #333;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 6px;
+} */
+
+.event-card h3 {
+  margin: 10px 0;
+}
+
+.view-btn {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  background: #555;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.event-details {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #444;
+}
+
+.event-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.book-btn {
+  flex: 1;
+  padding: 8px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.close-btn {
+  flex: 1;
+  padding: 8px;
+  background: #ccc;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

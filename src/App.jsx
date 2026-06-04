@@ -7,6 +7,9 @@ import DashboardPage from "./pages/DashboardPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import RoleRoute from "./components/RoleRoute";
 import UnauthorizedPage from "./pages/UnauthorizedPage";
+import EventPage from "./pages/EventPage";
+import BookingForm from "./components/BookingForm";
+
 
 const useAuth = () => {
   const [auth, setAuth] = useState({
@@ -60,6 +63,10 @@ export default function App() {
       <Route path="/unauthorized" element={<UnauthorizedPage />} />
 
       <Route path="*" element={<NotFoundPage />} />
+
+      <Route path="/event/:id" element={<EventPage />} />
+
+      <Route path="/booking" element={<BookingForm />} />
     </Routes>
   );
 }
